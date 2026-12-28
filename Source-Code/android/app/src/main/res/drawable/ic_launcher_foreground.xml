@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Blue/Green speech bubble emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M30,30h48c6.6,0 12,5.4 12,12v22c0,6.6 -5.4,12 -12,12H52l-14,11v-11h-8c-6.6,0 -12,-5.4 -12,-12V42c0,-6.6 5.4,-12 12,-12z" />
+    <!-- Globe/language circle in Blue -->
+    <path
+        android:fillColor="#0B57D0"
+        android:pathData="M54,39c-7.7,0 -14,6.3 -14,14s6.3,14 14,14 14,-6.3 14,-14 -6.3,-14 -14,-14z" />
+    <!-- Community green leaf / translation arc -->
+    <path
+        android:fillColor="#22A45D"
+        android:pathData="M54,39c7.7,0 14,6.3 14,14 0,3.2 -1.1,6.2 -2.9,8.5 -2.2,-7.1 -6.9,-12.8 -13.1,-16.3 -2.2,-1.2 -4.7,-2.1 -7.2,-2.6C47.4,40.4 50.6,39 54,39z" />
+    <!-- White translation bars inside emblem -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M46,51h16v3H46zM48,56.5h12v3H48zM51,46h6v2.5h-6z" />
+</vector>
